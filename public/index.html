@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#185FA5" />
+    <meta name="description" content="TaskFlow — Team Task Manager with role-based access control" />
+    <title>TaskFlow — Team Task Manager</title>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
+        background: #f5f5f0;
+        color: #1a1a1a;
+      }
+      /* CSS Variables for theming */
+      :root {
+        --color-background-primary: #ffffff;
+        --color-background-secondary: #f5f5f0;
+        --color-background-tertiary: #eeede8;
+        --color-background-info: #E6F1FB;
+        --color-background-danger: #FCEBEB;
+        --color-background-success: #EAF3DE;
+        --color-background-warning: #FAEEDA;
+        --color-text-primary: #1a1a1a;
+        --color-text-secondary: #5a5a5a;
+        --color-text-tertiary: #888780;
+        --color-text-info: #185FA5;
+        --color-text-danger: #A32D2D;
+        --color-text-success: #3B6D11;
+        --color-text-warning: #854F0B;
+        --color-border-tertiary: rgba(0,0,0,0.1);
+        --color-border-secondary: rgba(0,0,0,0.18);
+        --color-border-primary: rgba(0,0,0,0.25);
+        --border-radius-md: 8px;
+        --border-radius-lg: 12px;
+        --border-radius-xl: 16px;
+        --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        --font-serif: Georgia, 'Times New Roman', serif;
+        --font-mono: 'Fira Code', 'Courier New', monospace;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --color-background-primary: #1e1e1e;
+          --color-background-secondary: #2a2a2a;
+          --color-background-tertiary: #141414;
+          --color-background-info: #0C2D4A;
+          --color-background-danger: #3A1010;
+          --color-background-success: #142508;
+          --color-background-warning: #3A1F04;
+          --color-text-primary: #f0f0f0;
+          --color-text-secondary: #a0a0a0;
+          --color-text-tertiary: #707070;
+          --color-text-info: #85B7EB;
+          --color-text-danger: #F09595;
+          --color-text-success: #97C459;
+          --color-text-warning: #EF9F27;
+          --color-border-tertiary: rgba(255,255,255,0.1);
+          --color-border-secondary: rgba(255,255,255,0.18);
+          --color-border-primary: rgba(255,255,255,0.25);
+        }
+      }
+      input, select, textarea, button {
+        font-family: inherit;
+      }
+      select option {
+        background: var(--color-background-primary);
+        color: var(--color-text-primary);
+      }
+    </style>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
